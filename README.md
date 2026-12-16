@@ -4,11 +4,11 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-g82n.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=084c91)](https://www.linkedin.com/in/dev-gulshanpratap/)
-[![Resume](https://img.shields.io/badge/Resume_PDF-0f172a?style=for-the-badge&logo=readdotcv&logoColor=white)](https://portfolio-g82n.vercel.app/GulshanPratap-CV.pdf)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gulshanpratap42@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=dev-gulshanpratap&color=059669&style=for-the-badge&label=PROFILE+VIEWS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-059669?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-g82n.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/dev-gulshanpratap/)
+[![Resume](https://img.shields.io/badge/Resume_PDF-0f172a?style=flat-square&logo=readdotcv&logoColor=white)](https://portfolio-g82n.vercel.app/GulshanPratap-CV.pdf)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gulshanpratap42@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=dev-gulshanpratap&color=059669&style=flat-square&label=Views)
 
 </div>
 
@@ -19,17 +19,76 @@
 - 🎓 **MCA Candidate** at **Lovely Professional University** (`7.54 CGPA`) • **B.Sc. (Mathematics & Physics)**, MGKVP Varanasi
 - 📊 Building end-to-end **Data Analytics & ML pipelines** alongside **production Full-Stack web architectures**
 - 🏆 **Oracle Certified** (2025 Generative AI Professional & Data Science Professional) • **Deloitte**, **IBM**, & **HackerRank SQL** verified
-- 🚀 Open to **Data Analyst**, **ML Engineer**, and **Full-Stack / Backend SDE** roles *(Immediate joining availability)*
+- 🚀 Open to **Data Analyst**, **ML Engineer**, and **Full-Stack / Backend SDE** roles *(Immediate availability)*
 
 ---
 
 ### Core Engineering & Analytics Focus
 
-| Domain | Architecture & Execution Focus |
-| :--- | :--- |
-| **Data Science & AI Pipelines** | Exploratory data analysis (EDA), statistical evaluation (WER, classification metrics), audio/NLP pipelines (`Faster-Whisper`, `VAD`), and interactive `Streamlit` / `Plotly` dashboards |
-| **Backend & API Engineering** | Layered REST services (`Controller -> Service -> Repository`) in **Java 17 / Spring Boot 3.2**, secure **PHP PDO** prepared statements, relational **MySQL** schemas, and transactional ledgers |
-| **Modern Web Interfaces** | Responsive component architectures in **Next.js 16**, **React 19**, and **Tailwind CSS 4**, Vite API proxying, server actions, and dark/light accessible UIs |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>📊 Data &amp; ML</strong><br/><br/>
+      EDA, statistical evaluation (WER, classification metrics), audio/NLP pipelines (<code>Faster-Whisper</code>, <code>VAD</code>), and interactive <code>Streamlit</code> / <code>Plotly</code> dashboards.
+    </td>
+    <td width="33%" valign="top">
+      <strong>⚙️ Backend &amp; APIs</strong><br/><br/>
+      Layered REST architectures in <strong>Java 17 / Spring Boot 3.2</strong>, secure <strong>PHP PDO</strong> prepared statements, normalized <strong>MySQL</strong> schemas, and transaction ledgers.
+    </td>
+    <td width="33%" valign="top">
+      <strong>🎨 Modern Web</strong><br/><br/>
+      Responsive Bento &amp; SaaS interfaces with <strong>Next.js 16</strong>, <strong>React 19</strong>, <strong>Tailwind CSS 4</strong>, Vite API proxying, server actions, and dark/light themes.
+    </td>
+  </tr>
+</table>
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎬 <a href="https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system">VidText AI Studio</a></h4>
+      <a href="https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml">
+        <img src="https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml/badge.svg" alt="CI" />
+      </a>
+      <br/><br/>
+      AI speech-to-text &amp; 50+ language subtitle pipeline with Silero VAD, <code>yt-dlp</code> stream extraction, speaker mapping, WER benchmarking &amp; 7 export formats.<br/><br/>
+      <code>Python</code> <code>Faster-Whisper</code> <code>Streamlit</code> <code>NLP</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📒 <a href="https://github.com/dev-gulshanpratap/KhataBook">KhataBook Digital Ledger</a></h4>
+      <a href="https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml">
+        <img src="https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml/badge.svg" alt="CI" />
+      </a>
+      <br/><br/>
+      Full-stack financial ledger with layered REST API (<code>Controller → Service → FileHandler</code>) for credit/debit reconciliation, search &amp; summary metrics.<br/><br/>
+      <code>Java 17</code> <code>Spring Boot 3.2</code> <code>React 18</code> <code>Vite</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 <a href="https://github.com/dev-gulshanpratap/portfolio">Interactive Developer Portfolio</a></h4>
+      <a href="https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml">
+        <img src="https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml/badge.svg" alt="CI" />
+      </a>
+      · <a href="https://portfolio-g82n.vercel.app"><strong>Live Demo ↗</strong></a>
+      <br/><br/>
+      Interactive 3D Bento &amp; CLI-themed portfolio featuring server actions, filterable project showcases, AI Q&amp;A assistant, and certificate modal.<br/><br/>
+      <code>Next.js 16</code> <code>React 19</code> <code>Tailwind CSS 4</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏭 <a href="https://github.com/dev-gulshanpratap/machinery-rental-project">MachineryRent Platform</a></h4>
+      <a href="https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml">
+        <img src="https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml/badge.svg" alt="CI" />
+      </a>
+      <br/><br/>
+      Role-based industrial machinery rental platform with PDO prepared statements, session auth guards, maintenance tracking &amp; automated 18% GST invoicing.<br/><br/>
+      <code>PHP</code> <code>PDO</code> <code>MySQL</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -67,27 +126,16 @@
 
 ---
 
-### Featured Projects
-
-| Project | Architecture & Highlights | Stack | Build & Links |
-| :--- | :--- | :--- | :--- |
-| **VidText AI Studio** | Modular speech-to-text & 50+ language subtitle pipeline with Silero VAD, `yt-dlp` extraction, speaker overlap mapping, WER benchmarking & 7 export formats | `Python` `Faster-Whisper` `Streamlit` | [![CI](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system) |
-| **KhataBook Digital Ledger** | Layered REST API (`KhataController` / `KhataService` / `FileHandler`) for customer credit/debit reconciliation, search & summary analytics | `Java 17` `Spring Boot 3.2` `React` `Vite` | [![CI](https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/KhataBook) |
-| **Interactive Developer Portfolio** | Responsive 3D Bento & CLI-themed portfolio with server actions, filterable project showcase, and certificate verification modal | `Next.js 16` `React 19` `Tailwind CSS 4` | [![CI](https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/portfolio) · [Live](https://portfolio-g82n.vercel.app) |
-| **MachineryRent Platform** | Role-based equipment rental system using PDO prepared statements, session auth guards, maintenance tracking & 18% GST invoicing | `PHP` `PDO` `MySQL` `JavaScript` | [![CI](https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/machinery-rental-project) |
-
----
-
 ### Verified Certifications
 
-| Credential | Issuer | Credential ID | Year |
-| :--- | :--- | :--- | :---: |
-| **OCI 2025 Certified Generative AI Professional** | Oracle University | `103051945OCI25GAIOCP` | 2025 |
-| **OCI 2025 Certified Data Science Professional** | Oracle University | `103051945OCI25DSOCP` | 2025 |
-| **OCI 2025 Certified AI Foundations Associate** | Oracle University | Oracle Certified | 2025 |
-| **Data Analytics Job Simulation** | Deloitte | `59c61abc48ed0424a2c2eef` | 2026 |
-| **Python 101 for Data Science** | IBM (Cognitive Class) | `6d16e7dfd35240be9839e57870240168` | 2026 |
-| **SQL (Intermediate) Skill Certification** | HackerRank | Verified Skill Badge | 2025 |
+| Credential | Issuer & Verification ID | Year |
+| :--- | :--- | :---: |
+| **OCI 2025 Generative AI Professional** | Oracle University · `103051945OCI25GAIOCP` | 2025 |
+| **OCI 2025 Data Science Professional** | Oracle University · `103051945OCI25DSOCP` | 2025 |
+| **OCI 2025 AI Foundations Associate** | Oracle University · Certified | 2025 |
+| **Data Analytics Job Simulation** | Deloitte · `59c61abc48ed0424a2c2eef` | 2026 |
+| **Python 101 for Data Science** | IBM · `6d16e7dfd35240be9839e57870240168` | 2026 |
+| **SQL (Intermediate) Skill Certificate** | HackerRank · Verified | 2025 |
 
 ---
 
