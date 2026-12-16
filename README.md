@@ -17,10 +17,19 @@
 ### About Me
 
 - 🎓 **MCA Candidate** at **Lovely Professional University** (`7.54 CGPA`) • **B.Sc. (Mathematics & Physics)**, MGKVP Varanasi
-- 📊 Focused on **Exploratory Data Analysis (EDA)**, **Machine Learning pipelines**, **Predictive Dashboards**, and **Full-Stack Web Systems**
-- 🏆 **Oracle Certified** (2025 Generative AI Professional & Data Science Professional) • **Deloitte**, **IBM**, & **HackerRank SQL** certified
-- 🛠️ Bridging **Python Data Workflows** (`Pandas`, `NumPy`, `Scikit-learn`, `Streamlit`) with **Production Web Backends** (`Java Spring Boot`, `React`, `Next.js`, `MySQL`)
-- 🚀 Actively open to **Data Analyst**, **ML Engineer**, and **Software Development** opportunities *(Immediate availability)*
+- 📊 Building end-to-end **Data Analytics & ML pipelines** alongside **production Full-Stack web architectures**
+- 🏆 **Oracle Certified** (2025 Generative AI Professional & Data Science Professional) • **Deloitte**, **IBM**, & **HackerRank SQL** verified
+- 🚀 Open to **Data Analyst**, **ML Engineer**, and **Full-Stack / Backend SDE** roles *(Immediate joining availability)*
+
+---
+
+### Core Engineering & Analytics Focus
+
+| Domain | Architecture & Execution Focus |
+| :--- | :--- |
+| **Data Science & AI Pipelines** | Exploratory data analysis (EDA), statistical evaluation (WER, classification metrics), audio/NLP pipelines (`Faster-Whisper`, `VAD`), and interactive `Streamlit` / `Plotly` dashboards |
+| **Backend & API Engineering** | Layered REST services (`Controller -> Service -> Repository`) in **Java 17 / Spring Boot 3.2**, secure **PHP PDO** prepared statements, relational **MySQL** schemas, and transactional ledgers |
+| **Modern Web Interfaces** | Responsive component architectures in **Next.js 16**, **React 19**, and **Tailwind CSS 4**, Vite API proxying, server actions, and dark/light accessible UIs |
 
 ---
 
@@ -60,25 +69,25 @@
 
 ### Featured Projects
 
-| Project | Summary | Tech Stack | Link |
+| Project | Architecture & Highlights | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **VidText AI Studio** | Speech-to-text transcription, 50+ language subtitle translation, YouTube extraction, speaker analytics & 7 export formats | `Python` `Faster-Whisper` `Streamlit` `yt-dlp` | [Repository](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system) |
-| **KhataBook Digital Ledger** | Full-stack financial ledger & credit/debit transaction tracking system with REST APIs and customer summaries | `Java 17` `Spring Boot 3.2` `React` `Vite` | [Repository](https://github.com/dev-gulshanpratap/KhataBook) |
-| **Interactive Developer Portfolio** | Responsive 3D Bento & CLI-inspired developer portfolio showcasing projects, certifications & interactive UI | `Next.js 16` `React 19` `Tailwind CSS 4` | [Repository](https://github.com/dev-gulshanpratap/portfolio) · [Live](https://portfolio-g82n.vercel.app) |
-| **MachineryRent Platform** | Industrial equipment rental management platform with role-based admin panel, bookings & automated GST invoicing | `PHP` `PDO` `MySQL` `JavaScript` | [Repository](https://github.com/dev-gulshanpratap/machinery-rental-project) |
+| **VidText AI Studio** | Modular speech-to-text & 50+ language subtitle pipeline with Silero VAD, `yt-dlp` extraction, speaker overlap mapping, WER benchmarking & 7 export formats | `Python` `Faster-Whisper` `Streamlit` | [Repository](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system) |
+| **KhataBook Digital Ledger** | Layered REST API (`KhataController` / `KhataService` / `FileHandler`) for customer credit/debit reconciliation, search & summary analytics | `Java 17` `Spring Boot 3.2` `React` `Vite` | [Repository](https://github.com/dev-gulshanpratap/KhataBook) |
+| **Interactive Developer Portfolio** | Responsive 3D Bento & CLI-themed portfolio with server actions, filterable project showcase, and certificate verification modal | `Next.js 16` `React 19` `Tailwind CSS 4` | [Repository](https://github.com/dev-gulshanpratap/portfolio) · [Live](https://portfolio-g82n.vercel.app) |
+| **MachineryRent Platform** | Role-based equipment rental system using PDO prepared statements, session auth guards, maintenance tracking & 18% GST invoicing | `PHP` `PDO` `MySQL` `JavaScript` | [Repository](https://github.com/dev-gulshanpratap/machinery-rental-project) |
 
 ---
 
 ### Verified Certifications
 
-| Credential | Issuer | Year |
-| :--- | :--- | :---: |
-| **OCI 2025 Certified Generative AI Professional** | Oracle University | 2025 |
-| **OCI 2025 Certified Data Science Professional** | Oracle University | 2025 |
-| **OCI 2025 Certified AI Foundations Associate** | Oracle University | 2025 |
-| **Data Analytics Job Simulation** | Deloitte | 2026 |
-| **Python 101 for Data Science** | IBM (Cognitive Class) | 2026 |
-| **SQL (Intermediate) Skill Certification** | HackerRank | 2025 |
+| Credential | Issuer | Credential ID | Year |
+| :--- | :--- | :--- | :---: |
+| **OCI 2025 Certified Generative AI Professional** | Oracle University | `103051945OCI25GAIOCP` | 2025 |
+| **OCI 2025 Certified Data Science Professional** | Oracle University | `103051945OCI25DSOCP` | 2025 |
+| **OCI 2025 Certified AI Foundations Associate** | Oracle University | Oracle Certified | 2025 |
+| **Data Analytics Job Simulation** | Deloitte | `59c61abc48ed0424a2c2eef` | 2026 |
+| **Python 101 for Data Science** | IBM (Cognitive Class) | `6d16e7dfd35240be9839e57870240168` | 2026 |
+| **SQL (Intermediate) Skill Certification** | HackerRank | Verified Skill Badge | 2025 |
 
 ---
 
