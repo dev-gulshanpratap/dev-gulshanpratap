@@ -69,12 +69,12 @@
 
 ### Featured Projects
 
-| Project | Architecture & Highlights | Stack | Link |
+| Project | Architecture & Highlights | Stack | Build & Links |
 | :--- | :--- | :--- | :--- |
-| **VidText AI Studio** | Modular speech-to-text & 50+ language subtitle pipeline with Silero VAD, `yt-dlp` extraction, speaker overlap mapping, WER benchmarking & 7 export formats | `Python` `Faster-Whisper` `Streamlit` | [Repository](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system) |
-| **KhataBook Digital Ledger** | Layered REST API (`KhataController` / `KhataService` / `FileHandler`) for customer credit/debit reconciliation, search & summary analytics | `Java 17` `Spring Boot 3.2` `React` `Vite` | [Repository](https://github.com/dev-gulshanpratap/KhataBook) |
-| **Interactive Developer Portfolio** | Responsive 3D Bento & CLI-themed portfolio with server actions, filterable project showcase, and certificate verification modal | `Next.js 16` `React 19` `Tailwind CSS 4` | [Repository](https://github.com/dev-gulshanpratap/portfolio) · [Live](https://portfolio-g82n.vercel.app) |
-| **MachineryRent Platform** | Role-based equipment rental system using PDO prepared statements, session auth guards, maintenance tracking & 18% GST invoicing | `PHP` `PDO` `MySQL` `JavaScript` | [Repository](https://github.com/dev-gulshanpratap/machinery-rental-project) |
+| **VidText AI Studio** | Modular speech-to-text & 50+ language subtitle pipeline with Silero VAD, `yt-dlp` extraction, speaker overlap mapping, WER benchmarking & 7 export formats | `Python` `Faster-Whisper` `Streamlit` | [![CI](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system) |
+| **KhataBook Digital Ledger** | Layered REST API (`KhataController` / `KhataService` / `FileHandler`) for customer credit/debit reconciliation, search & summary analytics | `Java 17` `Spring Boot 3.2` `React` `Vite` | [![CI](https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/KhataBook) |
+| **Interactive Developer Portfolio** | Responsive 3D Bento & CLI-themed portfolio with server actions, filterable project showcase, and certificate verification modal | `Next.js 16` `React 19` `Tailwind CSS 4` | [![CI](https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/portfolio/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/portfolio) · [Live](https://portfolio-g82n.vercel.app) |
+| **MachineryRent Platform** | Role-based equipment rental system using PDO prepared statements, session auth guards, maintenance tracking & 18% GST invoicing | `PHP` `PDO` `MySQL` `JavaScript` | [![CI](https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml) · [Repo](https://github.com/dev-gulshanpratap/machinery-rental-project) |
 
 ---
 
@@ -91,10 +91,18 @@
 
 ---
 
-### Language Footprint
+### Language Footprint & Contribution Activity
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-gulshanpratap&layout=compact&theme=transparent&hide_border=true&title_color=10b981&text_color=7f8ea3" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-gulshanpratap/dev-gulshanpratap/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-gulshanpratap/dev-gulshanpratap/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/dev-gulshanpratap/dev-gulshanpratap/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 ---
