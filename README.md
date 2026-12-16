@@ -48,14 +48,25 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🌍 <a href="https://github.com/dev-gulshanpratap/Earthquake_Dashboard">Earthquake Data Analysis &amp; Predictive ML Dashboard</a></h4>
+      <a href="https://github.com/dev-gulshanpratap/Earthquake_Dashboard/actions/workflows/ci.yml">
+        <img src="https://github.com/dev-gulshanpratap/Earthquake_Dashboard/actions/workflows/ci.yml/badge.svg" alt="CI" />
+      </a>
+      <br/><br/>
+      Interactive seismic EDA &amp; tsunami risk prediction suite across 1,000 global events with <code>Folium</code> geospatial mapping, <code>Plotly</code> trend analytics, and a <code>Scikit-Learn</code> Random Forest classifier (<code>90.5%</code> accuracy, <code>95.1%</code> ROC-AUC) verified via <code>pytest</code>.<br/><br/>
+      <code>Python</code> <code>Streamlit</code> <code>Scikit-Learn</code> <code>Plotly</code> <code>Folium</code> <code>pytest</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🎬 <a href="https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system">VidText AI Studio</a></h4>
       <a href="https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml">
         <img src="https://github.com/dev-gulshanpratap/ai-video-to-text-translation-system/actions/workflows/ci.yml/badge.svg" alt="CI" />
       </a>
       <br/><br/>
-      AI speech-to-text &amp; 50+ language subtitle pipeline with Silero VAD, <code>yt-dlp</code> stream extraction, speaker mapping, WER benchmarking &amp; 7 export formats.<br/><br/>
-      <code>Python</code> <code>Faster-Whisper</code> <code>Streamlit</code> <code>NLP</code>
+      AI speech-to-text &amp; 50+ language subtitle pipeline with Silero VAD, <code>yt-dlp</code> stream extraction, speaker mapping, WER benchmarking (<code>pytest</code>) &amp; 7 export formats.<br/><br/>
+      <code>Python</code> <code>Faster-Whisper</code> <code>Streamlit</code> <code>pytest</code>
     </td>
     <td width="50%" valign="top">
       <h4>📒 <a href="https://github.com/dev-gulshanpratap/KhataBook">KhataBook Digital Ledger</a></h4>
@@ -63,8 +74,8 @@
         <img src="https://github.com/dev-gulshanpratap/KhataBook/actions/workflows/ci.yml/badge.svg" alt="CI" />
       </a>
       <br/><br/>
-      Full-stack financial ledger with layered REST API (<code>Controller → Service → FileHandler</code>) for credit/debit reconciliation, search &amp; summary metrics.<br/><br/>
-      <code>Java 17</code> <code>Spring Boot 3.2</code> <code>React 18</code> <code>Vite</code>
+      Full-stack financial ledger with layered REST API (<code>Controller → Service → FileHandler</code>) for credit/debit reconciliation, search &amp; summary metrics, backed by <code>JUnit 5</code> + <code>MockMvc</code> tests.<br/><br/>
+      <code>Java 17</code> <code>Spring Boot 3.2</code> <code>React 18</code> <code>JUnit 5</code>
     </td>
   </tr>
   <tr>
@@ -92,6 +103,12 @@
 
 ---
 
+### Data & SQL Reference Gists
+
+- 📊 **[Pandas EDA & ML Data Quality Audit Template](https://gist.github.com/dev-gulshanpratap/52623bcc8c7bdb89757cff9feaf0691d)** — Missingness profiling, IQR outlier summary & target correlation ranking
+- 🗄️ **[SQL Analytics & Window Functions Cheat Sheet](https://gist.github.com/dev-gulshanpratap/01eb287f8629a74e01c786586cd1bd13)** — Deduplication (`ROW_NUMBER`), MoM Growth (`LAG`), Rolling 7-Day Metrics & Top-N (`DENSE_RANK`)
+
+---
 ### Tech Stack
 
 **Data Science, Analytics & ML**
