@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:10b981&height=180&section=header&text=Gulshan%20Pratap&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%E2%80%A2%20Machine%20Learning%20%26%20Full-Stack%20Developer&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Gulshan Pratap Banner" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Gulshan Pratap - Data Analyst, ML & Full-Stack Developer" />
 </div>
 
 <div align="center">
@@ -108,5 +108,5 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:10b981&height=90&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Gulshan Pratap Footer" />
 </div>
