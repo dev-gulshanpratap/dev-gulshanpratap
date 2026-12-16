@@ -5,7 +5,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-g82n.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-gulshanpratap/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=084c91)](https://www.linkedin.com/in/dev-gulshanpratap/)
 [![Resume](https://img.shields.io/badge/Resume_PDF-0f172a?style=for-the-badge&logo=readdotcv&logoColor=white)](https://portfolio-g82n.vercel.app/GulshanPratap-CV.pdf)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gulshanpratap42@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=dev-gulshanpratap&color=059669&style=for-the-badge&label=PROFILE+VIEWS)
@@ -19,7 +19,7 @@
 - 🎓 **MCA Candidate** at **Lovely Professional University** (`7.54 CGPA`) • **B.Sc. (Mathematics & Physics)**, MGKVP Varanasi
 - 📊 Focused on **Exploratory Data Analysis (EDA)**, **Machine Learning pipelines**, **Predictive Dashboards**, and **Full-Stack Web Systems**
 - 🏆 **Oracle Certified** (2025 Generative AI Professional & Data Science Professional) • **Deloitte**, **IBM**, & **HackerRank SQL** certified
-- 🛠️ Comfortable bridging **Python Data Workflows** (`Pandas`, `NumPy`, `Scikit-learn`, `Streamlit`) with **Production Web Backends** (`Java Spring Boot`, `React`, `Next.js`, `MySQL`)
+- 🛠️ Bridging **Python Data Workflows** (`Pandas`, `NumPy`, `Scikit-learn`, `Streamlit`) with **Production Web Backends** (`Java Spring Boot`, `React`, `Next.js`, `MySQL`)
 - 🚀 Actively open to **Data Analyst**, **ML Engineer**, and **Software Development** opportunities *(Immediate availability)*
 
 ---
@@ -34,6 +34,7 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Full-Stack & Backend Engineering**
@@ -46,13 +47,14 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-**Tools, DevOps & Hardware**
+**Tools & Cloud**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![OCI](https://img.shields.io/badge/Oracle_Cloud-OCI_Certified-F80000?style=flat-square&labelColor=b91c1c)
 
 ---
 
